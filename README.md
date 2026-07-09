@@ -79,24 +79,24 @@ Every layer — batch job, streaming loop, and the API — shares a single insta
 ```
 forex_anomaly/
 │
-├── main.py                    # CLI entry (generate / train / evaluate / stream / run)
+├── main.py                    
 │
 ├── src/
-│   ├── data_generator.py      # synthetic event generation, UUID-keyed, leakage-free
-│   ├── feature_engineering.py # per-user feature vectors
-│   ├── model.py               # Isolation Forest + RobustScaler
-│   ├── autoencoder.py         # bottleneck autoencoder, NumPy implementation
-│   ├── evaluator.py           # metrics, ensembling, ground-truth loading
-│   ├── explainability.py      # rule-based narrative generator
-│   ├── alert_system.py        # alert construction + JSONL persistence
-│   ├── streamer.py            # event streamer + streaming pipeline
-│   └── api.py                 # FastAPI app
+│   ├── data_generator.py      
+│   ├── feature_engineering.py 
+│   ├── model.py               
+│   ├── autoencoder.py        
+│   ├── evaluator.py          
+│   ├── explainability.py     
+│   ├── alert_system.py      
+│   ├── streamer.py            
+│   └── api.py                 
 │
 ├── configs/
-│   └── config.yaml            # hyperparameters + paths
+│   └── config.yaml            
 │
-├── data/                      # produced at runtime, not committed
-├── models/                    # saved artefacts, not committed
+├── data/                     
+├── models/                   
 └── requirements.txt
 ```
 
